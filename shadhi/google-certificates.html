@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Google Certificates</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b,#020617);
+color:#fff;
+min-height:100vh;
+}
+
+header{
+text-align:center;
+padding:60px 20px;
+}
+
+header h1{
+font-size:50px;
+background:linear-gradient(90deg,#4285F4,#EA4335,#FBBC05,#34A853);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+header p{
+color:#bbb;
+margin-top:10px;
+}
+
+.grid{
+width:90%;
+max-width:1200px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+padding-bottom:60px;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+border-radius:25px;
+padding:30px;
+text-align:center;
+transition:.4s;
+border:1px solid rgba(255,255,255,.1);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 20px 40px rgba(66,133,244,.4);
+}
+
+.icon{
+font-size:65px;
+margin-bottom:20px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 28px;
+border-radius:30px;
+text-decoration:none;
+background:linear-gradient(90deg,#4285F4,#34A853);
+color:white;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Google Certificates</h1>
+<p>Google Professional Learning Journey</p>
+</header>
+
+<div class="grid">
+
+<div class="card">
+<div class="icon">🤖</div>
+<h2>Google AI Essentials</h2>
+<a class="btn" href="certificates/google-ai.pdf" target="_blank">View PDF</a>
+</div>
+
+<div class="card">
+<div class="icon">☁️</div>
+<h2>Google Cloud</h2>
+<a class="btn" href="certificates/google-cloud.pdf" target="_blank">View PDF</a>
+</div>
+
+<div class="card">
+<div class="icon">📊</div>
+<h2>Google Data Analytics</h2>
+<a class="btn" href="certificates/google-data.pdf" target="_blank">View PDF</a>
+</div>
+
+</div>
+
+</body>
+</html>
